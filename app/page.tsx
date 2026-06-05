@@ -73,6 +73,13 @@ export default function Home() {
           </article>
 
         </section>
+               
+
+        <footer className="text-center text-zinc-500 py-8">
+          LearnX Student Dashboard • Built with Next.js & Tailwind CSS
+        </footer>
+
+      
       </main>
     </div>
   );
